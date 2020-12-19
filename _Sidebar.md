@@ -1,1 +1,3 @@
-Home
+Abstract
+Objectives & Introduction
+Team Members & Responsibilities
