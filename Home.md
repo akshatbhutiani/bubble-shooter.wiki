@@ -18,4 +18,8 @@ The objective of this project is to develop a single-player 2D arcade game using
   * MP3 Device Driver
   * Game logic development
   * Hardware Integration
+> [Anirudh Ashrit](https://www.linkedin.com/in/anirudh-ashrit/)
+  * PCB Design
+  * Game logic development
+  * Hardware Integration 
  
