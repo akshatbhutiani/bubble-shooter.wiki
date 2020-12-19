@@ -14,3 +14,8 @@ The objective of this project is to develop a single-player 2D arcade game using
   * LED Matrix Device Driver & Interfacing
   * Graphics Device Driver
   * Game logic development
+> [Amiraj Nigam](https://www.linkedin.com/in/amirajnigam/)
+  * MP3 Device Driver
+  * Game logic development
+  * Hardware Integration
+ 
