@@ -15,4 +15,14 @@
 | 1 | 10/12/2020 | 10/18/2020 | Literature Survey of Previous Year Projects | Completed |
 | 1 | 10/16/2020 | 10/18/2020 | Submission of project proposal | Completed |
 | 2 | 10/18/2020 | 10/20/2020 | Create Github repository and Wiki page | Completed |
-| 1 | 10/20/2020 | 11/01/2020 | Read & familiarize with LED Matrix Data Sheet | Completed |
+| 3 | 10/20/2020 | 11/01/2020 | Read & familiarize with LED Matrix Data Sheet | Completed |
+| 3 | 10/20/2020 | 11/01/2020 | Finalize Components & place order | Completed |
+| 4 | 11/01/2020 | 11/10/2020 | Understanding ball tracing and ball queue logic | Completed |
+| 5 | 11/09/2020 | 11/10/2020 | Finalize Wiki Schedule | Completed |
+| 5 | 11/09/2020 | 11/15/2020 | LED Matrix Device Driver Development | Completed |
+| 5 | 11/09/2020 | 11/15/2020 | Joystick Device Driver Development | Completed |
+| 5 | 11/09/2020 | 11/15/2020 | MP3 Player Device Driver Development | Completed |
+| 6 | 11/16/2020 | 11/22/2020 | Game logic development | Completed |
+| 7 | 11/16/2020 | 11/22/2020 | Testing trigger motions | Completed |
+| 7 | 11/16/2020 | 11/22/2020 | Testing game logic | Completed |
+| 7 | 11/16/2020 | 11/22/2020 | PCB Designing | Completed |
