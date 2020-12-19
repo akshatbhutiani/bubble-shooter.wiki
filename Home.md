@@ -10,3 +10,7 @@ The objective of this project is to develop a single-player 2D arcade game using
   * Analog Joystick Device Driver & Interfacing
   * Graphics Device Driver, Splash screens
   * Game logic development 
+> [Hisaam Hashim](https://www.linkedin.com/in/hisaam-hashim/)
+  * LED Matrix Device Driver & Interfacing
+  * Graphics Device Driver
+  * Game logic development
