@@ -8,3 +8,9 @@
 | 5 | Power Supply | [5V/3A Power Supply](https://www.amazon.com/inShareplus-Voltage-Transformer-100-240V-Connector/dp/B01GCI9G4O/ref=sr_1_1_sspa?dchild=1&keywords=5v%2Bpower%2Bsupply&qid=1604997761&sr=8-1-spons&spLa=ZW5jcnlwdGVkUXVhbGlmaWVyPUEzUk1FVEpQWTFYUFBGJmVuY3J5cHRlZElkPUEwOTQ2MjkzMVE3UTZIMTdTVlpGNyZlbmNyeXB0ZWRBZElkPUEwNjkwMzM5MkZPNUtPOEJVNDJMWiZ3aWRnZXROYW1lPXNwX2F0ZiZhY3Rpb249Y2xpY2tSZWRpcmVjdCZkb05vdExvZ0NsaWNrPXRydWU&th=1) | 1 | $8.99 |
 | 6 | PAM8403 Amplifier and Speaker | [Amplifier & Speaker](https://www.amazon.com/gp/product/B07CRVRG83/ref=ppx_yo_dt_b_asin_title_o00_s00?ie=UTF8&psc=1) | 1 | $11.99 |
 | 7 | Push Buttons | [Push Button](https://www.amazon.com/gp/product/B07SVSYDNM/ref=ppx_yo_dt_b_asin_title_o09_s00?ie=UTF8&psc=1) | 1 | $7.99 |
+
+# Schedule 
+| Week # | Start Date | End Date | Task | Status |
+| ------ | ---------- | -------- | ---- | ------ |
+| 1 | 10/12/2020 | 10/18/2020 | Literature Survey of Previous Year Projects | Completed |
+| 1 | 10/16/2020 | 10/18/2020 | Submission of Final project Proposal | Completed |
