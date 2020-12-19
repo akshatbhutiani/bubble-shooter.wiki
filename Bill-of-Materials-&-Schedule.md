@@ -13,4 +13,4 @@
 | Week # | Start Date | End Date | Task | Status |
 | ------ | ---------- | -------- | ---- | ------ |
 | 1 | 10/12/2020 | 10/18/2020 | Literature Survey of Previous Year Projects | Completed |
-| 1 | 10/16/2020 | 10/18/2020 | Submission of Final project Proposal | Completed |
+| 1 | 10/16/2020 | 10/18/2020 | Submission of project Proposal | Completed |
