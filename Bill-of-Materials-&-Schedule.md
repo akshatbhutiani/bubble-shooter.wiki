@@ -14,3 +14,4 @@
 | ------ | ---------- | -------- | ---- | ------ |
 | 1 | 10/12/2020 | 10/18/2020 | Literature Survey of Previous Year Projects | Completed |
 | 1 | 10/16/2020 | 10/18/2020 | Submission of project Proposal | Completed |
+| 2 | 10/18/2020 | 10/20/2020 | Create Github repository and Wiki page | Completed |
