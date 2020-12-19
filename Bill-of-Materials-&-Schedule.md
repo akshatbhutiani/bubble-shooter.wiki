@@ -26,3 +26,5 @@
 | 7 | 11/16/2020 | 11/22/2020 | Testing trigger motions | Completed |
 | 7 | 11/16/2020 | 11/22/2020 | Testing game logic | Completed |
 | 7 | 11/16/2020 | 11/22/2020 | PCB Designing | Completed |
+| 8 | 11/22/2020 | 12/01/2020 | Integrate Game Logic & Sounds with LED Matrix | Completed |
+| 8 | 12/01/2020 | 12/05/2020 | Integrate sub system | Completed |
