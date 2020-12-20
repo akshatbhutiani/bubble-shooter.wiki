@@ -24,5 +24,15 @@ This project was a fun and strenuous application of our engineering and project 
 After completing the driver labs during CMPE 244, we felt confident that we could develop a driver, for the Adafruit LED matrix, without using any third-party libraries. We researched the hardware operations of the LED matrix and how to drive the RGB LED. Once we could control LEDs one at a time, the project evolved from an engineering problem into more of a creative exercise.
 
 Overall I think the biggest lesson that we learned is project management based. We spent a lot of time choosing between various game designs and it forced us to start our final iteration later than we would have liked. However, we bonded together and worked hard, and managed to get the game working.
-***
 
+# References
+## Acknowledgment
+We would like to sincerely thank Professor [Preetpal Kang](https://www.linkedin.com/in/preetpalkang/) for his all-round guidance, feedback, and support. His classroom lectures were significant in imparting knowledge on embedded systems. Further, we would like to thank the ISA team for their advice.
+
+## References used
+* [RGB Panel Hookup guide 1](https://learn.sparkfun.com/tutorials/rgb-panel-hookup-guide?_ga=2.111533508.177452041.1605078754-2035904423.1601235282)
+* [RGB Panel Hookup guide 2](https://www.mouser.com/datasheet/2/737/32x16-32x32-rgb-led-matrix-1396574.pdf)
+* [Shift register datasheet](http://www.rayslogic.com/propeller/Programming/AdafruitRGB/MBI5026.pdf)
+* [VS1053B datasheet](https://datasheetspdf.com/pdf-file/640613/VLSI/VS1053B/1)
+* [Autodesk Eagle software tutorial](https://www.youtube.com/watch?v=1AXwjZoyNno)
+* [Joystick reference](https://www.youtube.com/watch?v=WW-VwLfq2aU&feature=youtu.be)
