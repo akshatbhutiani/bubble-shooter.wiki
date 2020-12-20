@@ -17,3 +17,12 @@ As with any other project, even this threw challenges along the way.
 
 # Project Video
 [Project demo](https://www.youtube.com/watch?v=Ahn2QugTaZU&feature=youtu.be)
+
+# Conclusion
+This project was a fun and strenuous application of our engineering and project management skills.
+
+After completing the driver labs during CMPE 244, we felt confident that we could develop a driver, for the Adafruit LED matrix, without using any third-party libraries. We researched the hardware operations of the LED matrix and how to drive the RGB LED. Once we could control LEDs one at a time, the project evolved from an engineering problem into more of a creative exercise.
+
+Overall I think the biggest lesson that we learned is project management based. We spent a lot of time choosing between various game designs and it forced us to start our final iteration later than we would have liked. However, we bonded together and worked hard, and managed to get the game working.
+***
+
