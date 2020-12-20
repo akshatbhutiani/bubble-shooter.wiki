@@ -14,3 +14,6 @@ As with any other project, even this threw challenges along the way.
 * First major challenge was to clear all the same colored balls once it was hit by the ball that was launched.
 * The second challenge was to figure out an algorithm for the released ball to either get attached or destroyed when it touches the ball-block.
 * Designing the functionalities of border walls to bounce the released ball, the wall to come down and be destroyed if the player ball touches it, and aligning with nearby balls were few other challenges faced in game design. A function that scans the ball-block and then returns the number of different colored bubbles present was implemented to identify and destroy all the same colored bubbles. Balls were defined with sticky and player properties and when the player ball encounters the sticky property, stops moving and either sticks to it or destroys it. Similarly, a wall and bounce property was defined to guide the ball. 
+
+# Project Video
+[Project demo](https://www.youtube.com/watch?v=Ahn2QugTaZU&feature=youtu.be)
