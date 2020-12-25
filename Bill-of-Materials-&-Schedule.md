@@ -28,3 +28,5 @@
 | 7 | 11/16/2020 | 11/22/2020 | PCB Designing | Completed |
 | 8 | 11/22/2020 | 12/01/2020 | Integrate Game Logic & Sounds with LED Matrix | Completed |
 | 8 | 12/01/2020 | 12/05/2020 | Integrate sub system | Completed |
+| 9 | 12/01/2020 | 12/07/2020 | Address bugs | Completed |
+| 9 | 12/01/2020 | 12/10/2020 | Final Demo | Completed |
