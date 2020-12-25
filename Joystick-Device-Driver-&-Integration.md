@@ -12,6 +12,6 @@ The ADA512 joystick's device driver works on the principle that the ADC pins wil
 
 | X values and mapping  | Y values and mapping |
 | ------------- | ------------- |
-| 2297 (center)  |   |
-|  43 (left) | Content Cell  |
-|  4095 (right) | Content Cell  |
+| 2297 (center)  | 2100 (center)  |
+|  43 (left) | 300 (down) |
+|  4095 (right) | 4000 (up) |
