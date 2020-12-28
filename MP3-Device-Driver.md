@@ -2,8 +2,8 @@ The MP3 shield communicates with the sister SJ2 board through SPI communication 
 
 | Label | Name | Function | Pin Connection | Description |
 | ----- | ---- | -------- | ---------- | ----------- |
-| 1 | MP3-DREQ | Decoder Data Request | Pin 0.1 | MP3 decoder signals to master to ready to receive next 32 bytes of data |
-| 2 | MP3-CS | VS1053B Chip Select | Pin 0.22 | Chip select pin for MP3 decoder to be activated while sending control signals |
+| 1 | MP3-DREQ | Decoder Data Request | Pin 0.1 | MP3 decoder signals to master that it is ready to receive the next 32 bytes of data |
+| 2 | MP3-CS | VS1053B Chip Select | Pin 0.22 | Chip select pin for the MP3 decoder to be activated while sending control signals |
 | 3 | MP3-DS | VS1053B Data CS | Pin 0.0 | Data Chip Select Pin for the MP3 decoder to be activated while sending audio data signals |
 | 4 | MP3-RST | VS1053 Reset | 	Pin 0.10 |Reset pin for the MP3 Decoder |
 | 5 | MOSI | Master Output Slave Input | Pin 0.18 | Master sends data to the slave over SPI bus |
