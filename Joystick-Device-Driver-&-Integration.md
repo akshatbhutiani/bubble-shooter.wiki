@@ -15,3 +15,14 @@ The ADA512 joystick's device driver works on the principle that the ADC pins wil
 | 2297 (center)  | 2100 (center)  |
 |  43 (left) | 300 (down) |
 |  4095 (right) | 4000 (up) |
+
+### Steps to read joystick data
+* Turn on the ADC data peripheral.
+* Make the ADC pin operational by setting the appropriate pin functionality using the IOCON registers.
+* Set the appropriate ADC clock (12.4 MHz is the maximum clock supported by the ADC)
+* Set the ADC pin functionality as input.
+* Select the number of channels to read.
+* Select burst mode for immediate conversion.
+
+`void adc__initialize(void){`
+
