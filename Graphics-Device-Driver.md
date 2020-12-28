@@ -17,5 +17,6 @@ modify_pixel(led_display, rgb, start_cursor.x + 6, start_cursor.y + 4, choose_ba
 modify_pixel(led_display, rgb, start_cursor.x + 7, start_cursor.y + 3, choose_back_frame);
 modify_pixel(led_display, rgb, start_cursor.x + 8, start_cursor.y + 1, choose_back_frame);
 modify_pixel(led_display, rgb, start_cursor.x + 8, start_cursor.y + 2, choose_back_frame);
+}
 
 ```
