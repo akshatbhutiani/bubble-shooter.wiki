@@ -39,4 +39,31 @@ The game has 3 levels apart from the main menu, Credit scene, and Game-over scre
 | 1 | 1 | 0 | Yellow |
 | 1 | 1 | 1 | Black |
 
+### Implementation
+1) Initialize the LED matrix by configuring necessary pin directions.
+2) Disable Output Enable (OE) GPIO before feeding matrix data
+3) Select the required row by setting bits on A, B, C, D GPIO pins.
+4) Loop through the pixels (columns) in the selected row and set the pixel color on R, G, B GPIO pins.
+5) Set zero on R, G, B GPIO pins to mask that particular pixel.
+6) Set and Reset the clock for pushing the R, G, B bits for each column.
+7) Issue latch to mark the row's completion and reset the latch before going to the next row.
+8) Follow steps 2 to 7 for other rows
 
+```
+for (uint8_t row = 0; row < (MAX_ROW); row++) {
+     disableOE();
+     set_row(row);
+     for (uint8_t col = 0; col < MAX_COL; col++) {
+       LPC_GPIO0->PIN |= (1 << CLK);
+       set_color_bottom(game_matrix[row + (MAX_ROW / 2)][col]);
+       set_color_top(game_matrix[row][col]);
+       LPC_GPIO0->PIN &= ~(1 << CLK);
+     }
+     LPC_GPIO0->PIN |= (1 << LAT);
+     enableOE();
+     LPC_GPIO0->PIN &= ~(1 << LAT);
+     enableOE();
+     vTaskDelay(1);
+}
+
+```
