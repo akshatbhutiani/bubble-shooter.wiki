@@ -24,5 +24,26 @@ The ADA512 joystick's device driver works on the principle that the ADC pins wil
 * Select the number of channels to read.
 * Select burst mode for immediate conversion.
 
-`void adc__initialize(void){`
+``` 
+void adc__initialize(void)
+{
+Turn ON ADC peripheral;
+make ADC operational;
+set ADC clock;
+Set Pin functions;
+select ADC channels;
+start burst mode;
+}  
+data get_data(adc_channel_e x_port, adc_channel_e y_port, gpio_s button_press) {
+data s;
+s.x_data = adc__get_adc_value(x_port);
+s.y_data = adc__get_adc_value(y_port);
+if (gpio__get(button_press)) {
+s.switch_pressed = true;
+} else {
+s.switch_pressed = false;
+}
+return s;
+}
+```
 
