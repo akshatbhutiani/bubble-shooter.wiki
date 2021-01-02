@@ -17,3 +17,79 @@ The MP3 shield communicates with the sister SJ2 board through SPI communication 
 # Software Design & Implementation
 We initialize the SSP0 and the SJ2 pins connected to the MP3 decoder with the appropriate I/O configurations. We then configure the decoder registers by selecting the MP3 chip select pin and begin to write data over SPI. These include the mode (default), clock frequency multiplier (3x), volume (max), and audio (44100 Hz stereo data). We then flush the mp3 decoder, sending it 2500 bytes. We create a low priority task (read_song_from_sd_card) to read from the SD Card. Read_song_from_sd_card task first opens the mp3 file on the sd card and determines the size. 512 bytes are read in at a time to a global array (whenever the music playing task has finished playing the previous 16 bytes) and sets a global variable (sdready) to true. It will continue to do this until the file has been completely read, and then start over from the beginning.
 
+### Feeding the decoder & playing music
+We create another low priority task (play_song_task) to play music. If the MP3 DREQ pin is currently set, it delays. Otherwise, whenever sdready is true, it selects the Data chip select line and sends 32 bytes over the SPI bus. It then deselects data chip select and redoes this 16 times (sending the 512 bytes that have been read). After it has sent all 512 bytes, it sets sdready to false so the read_song_from_sd_card task knows to read in the next 512 bytes. It continues to repeat this process for as long as mp3sdcard reads in data to the array.
+
+**Task to read song from SD Card -**
+
+``` 
+void read_level_1_bgm_from_sdcard(void *p) {
+ vTaskSuspend(NULL);
+ unsigned int ptr_to_bytes_read = 0;
+ while (1) {
+   const char filename_path[] = "level1.mp3";
+   FIL song;
+   // Open or creates a file
+   FRESULT check = f_open(&song, filename_path, (FA_READ | FA_OPEN_ALWAYS));
+   if (FR_OK == check) {
+     f_lseek(&song, f_size(&song));
+     current_position_in_mp3_file = f_tell(&song);
+     current_position_in_mp3_file /= 32;
+     f_lseek(&song, 0);
+     mp3_file_size = 0;
+     song_position = 0;
+     f_read(&song, &data_buffer, BYTES_TO_READ, &ptr_to_bytes_read);
+     while (mp3_file_size < current_position_in_mp3_file + 32) {
+       if (song_position == 16 & sdready == false || sdready == false) {
+         f_read(&song, &data_buffer, BYTES_TO_READ, &ptr_to_bytes_read);
+         mp3_file_size += 16;
+         song_position = 0;
+         sdready = true;
+       }
+       vTaskDelay(1);
+     }                            
+     printf("Song finished! \n");
+     f_close(&song);              
+     song_position = 0;
+     mp3_file_size = 0;
+     vTaskDelay(500);
+   }
+   else {
+     printf("Failed to read SD card \n");
+   }
+   vTaskDelay(1);
+  }
+ }
+```
+
+**Task to play song**
+```
+void play_song_task(void *p) {
+ vTaskSuspend(NULL);
+ while (mp3_file_size < current_position_in_mp3_file + 32) {
+   while ((song_position < 16) && (sdready == true) && (mp3_sel == 0)) {
+     while (!(LPC_GPIO0->PIN & (MP3_DREQ))) {
+       vTaskDelay(1);
+       ;
+     }
+     LPC_GPIO0->CLR = (MP3_DCS);
+     for (int a = 0; a < 32; a++) {
+       spi0_ExchangeByte(data_buffer[a + (song_position * 32)]);
+     }
+     // sdready = false;
+     song_position++;
+     LPC_GPIO0->SET = (MP3_DCS);
+     if (song_position == 16) {
+       mp3_sel = 0;
+       sdready = false;
+     }
+   }
+ }
+}
+```
+
+### Binary Semaphore
+We have created 2 tasks - a consumer task that runs on high priority (play_song_task) and a producer task which runs on low priority (check_which_song_recieved_from_main_sj2_board_semaphore_give). This producer task selects which MP3 music needs to be played and accordingly signals the consumer task through a binary semaphore. The consumer task upon receiving the semaphore suspends all other song handlers and plays the selected track.
+
+### Communication between Main and Sister SJ2 board
+We have initialized 3 GPIO pins each on the main board (Pins 0.15, 0.18 and 0.1) and on the sister board (Pins 2.0, 2.2 and 2.5). The Main board is used to send output and the sister board receives input. The values read from these 3 pins are used to decide which track will be played by the consumer task.
