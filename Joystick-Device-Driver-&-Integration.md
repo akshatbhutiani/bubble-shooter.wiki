@@ -7,6 +7,9 @@ An ADA512 2-axis Analog Joystick and Button is used for controlling the movement
 * On-board button
 * High sensitivity
 
+![Soldered Joystick](https://github.com/akshatbhutiani/bubble-shooter/blob/main/Images/Soldered_and_working.jpg)
+
+
 # Software Design & Implementation
 The ADA512 joystick's device driver works on the principle that the ADC pins will be able to read the x and y values. The joystick consists of 2 inbuilt potentiometers that provide output (x and y directions) according to the way the joystick is moved.
 
