@@ -18,6 +18,8 @@ We use a 32x64 LED matrix consisting of 2048 LEDs arranged in 32 rows and 64 col
 | OE | Pin 1.20 |
 | GND | GND |
 
+![LED Matrix Interfacing](https://github.com/akshatbhutiani/bubble-shooter/blob/main/Images/LED_Matrix_Interfacing.png)
+
 # LED Matrix Specifications
 * 5V regulated power input
 * 4A max (all LEDs on)
