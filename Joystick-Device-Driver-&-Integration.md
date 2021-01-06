@@ -7,7 +7,7 @@ An ADA512 2-axis Analog Joystick and Button is used for controlling the movement
 * On-board button
 * High sensitivity
 
-![Soldered Joystick](https://github.com/akshatbhutiani/bubble-shooter/blob/main/Images/Soldered_and_working.jpg)
+![Soldered Joystick](https://github.com/akshatbhutiani/bubble-shooter/blob/main/Images/Soldered_and_working.jpg) ![Breakout diagram](https://github.com/akshatbhutiani/bubble-shooter/blob/main/Images/Break_out_board.jpg)
 
 
 # Software Design & Implementation
