@@ -1,5 +1,7 @@
 We have managed to program the graphics in a relatively simple way by looking at the ADAFruit gfx library that comes ready to use with Arduino. Our graphics driver can implement graphics and animations such as letters, numbers, ball appearance and ball disappearance etc.
 
+![Graphics Display using the custom device driver](https://github.com/akshatbhutiani/bubble-shooter/blob/main/Images/Graphics.jpg)
+
 ```
 void place_launcher(LedMatrixDisplay led_display, pixel_color rgb, gfx__cursor start_cursor, bool 
 choose_back_frame) {
