@@ -13,6 +13,7 @@ The MP3 shield communicates with the sister SJ2 board through SPI communication 
 | 9 | GND | GND | GND | GND connected to PCB |  
 
 # Hardware Design
+![MP3 Design](https://github.com/akshatbhutiani/bubble-shooter/blob/main/Images/MP3layout.png)
 
 # Software Design & Implementation
 We initialize the SSP0 and the SJ2 pins connected to the MP3 decoder with the appropriate I/O configurations. We then configure the decoder registers by selecting the MP3 chip select pin and begin to write data over SPI. These include the mode (default), clock frequency multiplier (3x), volume (max), and audio (44100 Hz stereo data). We then flush the mp3 decoder, sending it 2500 bytes. We create a low priority task (read_song_from_sd_card) to read from the SD Card. Read_song_from_sd_card task first opens the mp3 file on the sd card and determines the size. 512 bytes are read in at a time to a global array (whenever the music playing task has finished playing the previous 16 bytes) and sets a global variable (sdready) to true. It will continue to do this until the file has been completely read, and then start over from the beginning.
