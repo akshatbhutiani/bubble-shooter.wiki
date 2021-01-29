@@ -25,7 +25,7 @@ After completing the driver labs during CMPE 244, we felt confident that we coul
 
 Overall I think the biggest lesson that we learned is project management based. We spent a lot of time choosing between various game designs and it forced us to start our final iteration later than we would have liked. However, we bonded together and worked hard, and managed to get the game working.
 
-# References
+# Acknowledgment & References
 ## Acknowledgment
 We would like to sincerely thank Professor [Preetpal Kang](https://www.linkedin.com/in/preetpalkang/) for his all-round guidance, feedback, and support. His classroom lectures were significant in imparting knowledge on embedded systems. Further, we would like to thank the ISA team for their advice.
 
